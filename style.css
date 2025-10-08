@@ -1,0 +1,156 @@
+body{
+    font-family: sans-serif;
+}
+.parent {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: repeat(9, 1fr);
+    gap: 8px;
+    padding: 2rem;
+
+    
+}
+    
+.header {
+    grid-column: span 9 / span 9;
+    background-color: pink;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 1rem;
+    a{
+        text-decoration: none;
+        padding-right: 1rem;
+        color: black;
+
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+    span{
+        font-style: italic;
+    }
+nav{
+    padding-right: 1rem;
+}
+
+}
+h3{
+    padding-left: 2rem;
+}
+
+.hero {
+    grid-column: span 4 / span 4;
+    grid-row: span 4 / span 4;
+    grid-row-start: 2;
+    background-color: pink;
+    border-radius: 1rem;
+    padding: 1rem;
+    p{
+        font-size: 2rem;
+        font-weight: bold;
+    }
+    span{
+        font-style:italic ;
+        font-weight: 300;
+    }
+    .flower-icon{
+        display: flex;
+        justify-content: end;
+    }
+}
+
+.profile-picture {
+    grid-column: span 2 / span 2;
+    grid-row: span 4 / span 4;
+    grid-column-start: 5;
+    grid-row-start: 2;
+    background-color: pink;
+    border-radius: 1rem;
+    img{
+        border-radius: 1rem;
+        width: 100%;
+        /* height: 100%; */
+        object-fit: cover;
+    }
+}
+
+.musea {
+    grid-column: span 3 / span 3;
+    grid-row: span 7 / span 7;
+    grid-column-start: 7;
+    grid-row-start: 2;
+    background-color: pink;
+    border-radius: 1rem;
+    padding: 1rem;
+    hr {
+    color: pink;
+
+}
+img{
+    border-radius: 1rem;
+    width: 100%;
+    /* height: 100%; */
+    object-fit: cover;
+}
+h4{
+    padding: 1rem;
+}
+}
+.bio {
+    grid-column: span 3 / span 3;
+    grid-row: span 4 / span 4;
+    grid-row-start: 6;
+    background-color: pink;
+    border-radius: 1rem;
+    padding: 2rem;
+    p{
+        margin-top: 9rem;
+        padding-right: 5rem;
+    }
+}
+
+.contact-me {
+    grid-column: span 3 / span 3;
+    grid-row: span 4 / span 4;
+    grid-column-start: 4;
+    grid-row-start: 6;
+    background-color:palevioletred;
+    border-radius: 1rem;
+    :first-child{
+        display: flex;
+        justify-content: space-between;
+        padding: 0.5rem;
+
+    }
+    h2{
+        display: flex;
+        /* align-items:last baseline; */
+        justify-content:last baseline;
+        margin-top: 13rem;
+        font-size: 2rem;
+        padding-left: 1rem;
+    }
+}
+
+.social {
+    grid-column: span 3 / span 3;
+    grid-column-start: 7;
+    grid-row-start: 9;
+    background-color: pink;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+    padding: 1rem;
+    margin-top: 1rem;
+    a{
+        text-decoration: none;
+        color: black;
+        padding: 0.5rem;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+}
+        
